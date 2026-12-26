@@ -1,0 +1,25 @@
+{
+  "name": "switchback",
+  "version": "1.0.0",
+  "description": "Turn any real road into a 3D one you can drive, render or export",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node app/build.mjs"
+  },
+  "repository": "github:djpek/Switchback",
+  "author": "Dj vrYT",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/overpass": "^6.0.0",
+    "@mapbox/vector-tile": "^3.0.0",
+    "clipper-lib": "^6.4.2",
+    "earcut": "^3.3.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "leaflet": "^1.9.4",
+    "n8ao": "^2.1.2",
+    "pbf": "^5.2.1",
+    "pmtiles": "^4.5.0",
+    "three": "^0.188.0"
+  }
+}
