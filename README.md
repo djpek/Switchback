@@ -50,4 +50,8 @@ That writes `docs/index.html`. The code is in `app/src`:
 
 ## License
 
-The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE), the same as [RingLink](https://github.com/djpek/RingLink): free to use, change and share for anything noncommercial. Models, textures and map data have their own licenses, listed in [CREDITS.md](CREDITS.md). Keep those credits if you share what you make.
+The code is under the [Apache License 2.0](LICENSE): it is free to use, change and share, including commercially. If you share Switchback or something based on it, keep the license and the [NOTICE](NOTICE) file, which credits Dj vrYT, and say which files you changed.
+
+Made something with Switchback? A link back is appreciated.
+
+Models, textures and map data have their own licenses, listed in [CREDITS.md](CREDITS.md). Keep those credits if you share what you make.
