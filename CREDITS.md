@@ -1,6 +1,6 @@
 # Credits
 
-The MIT license covers Switchback's code. These parts belong to other people and keep their own licenses.
+The PolyForm Noncommercial License covers Switchback's code. These parts belong to other people and keep their own licenses.
 If you share a road you made, keep these credits with it.
 
 ## Models and textures

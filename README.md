@@ -50,4 +50,4 @@ That writes `docs/index.html`. The code is in `app/src`:
 
 ## License
 
-The code is [MIT](LICENSE). Models, textures and map data have their own licenses, listed in [CREDITS.md](CREDITS.md). Keep those credits if you share what you make.
+The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE), the same as [RingLink](https://github.com/djpek/RingLink): free to use, change and share for anything noncommercial. Models, textures and map data have their own licenses, listed in [CREDITS.md](CREDITS.md). Keep those credits if you share what you make.
